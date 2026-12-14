@@ -1,0 +1,48 @@
+UNIT TESTS
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_invalid_test_split (test_analysis.AnalysisTests.test_invalid_test_split) ... ok
+test_metrics_and_summary (test_analysis.AnalysisTests.test_metrics_and_summary) ... ok
+test_generate_requested_record_count (test_data.DataTests.test_generate_requested_record_count) ... ok
+test_reject_duplicate_ids (test_data.DataTests.test_reject_duplicate_ids) ... ok
+test_reject_invalid_rating (test_data.DataTests.test_reject_invalid_rating) ... ok
+test_reject_missing_column (test_data.DataTests.test_reject_missing_column) ... ok
+test_reject_zero_records (test_data.DataTests.test_reject_zero_records) ... ok
+test_reproducible_generation (test_data.DataTests.test_reproducible_generation) ... ok
+test_valid_dataset (test_data.DataTests.test_valid_dataset) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.078s
+
+OK
+
+25,000 RECORD RUN
+FOOD DELIVERY TRACKER — RUN COMPLETE
+records: 25000
+train_records: 20000
+test_records: 5000
+mae_minutes: 3.182
+rmse_minutes: 4.005
+r2: 0.9426
+delayed_orders: 12280
+anomaly_count: 8
+elapsed_seconds: 0.077
+Outputs saved to: /mnt/data/Food_Delivery_Tracker_Day17/output
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

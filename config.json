@@ -1,0 +1,7 @@
+{
+  "random_seed": 42,
+  "default_records": 25000,
+  "test_size": 0.2,
+  "anomaly_zscore_threshold": 3.0,
+  "output_dir": "output"
+}
